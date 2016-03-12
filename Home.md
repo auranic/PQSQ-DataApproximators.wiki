@@ -1,6 +1,6 @@
-# Documentation for the use of PQSQ-based Matlab methods for computing data approximators
+# Documentation for the use of PQSQ-based Matlab methods for data analysis 
 
-Functions
+**Functions:**
 
 _PQSQMean(x,intervals,function_pointer,varargin)_
 
